@@ -1,5 +1,5 @@
 import SectionWrapper from "./SectionWrapper";
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { GitBranch, Link, X, Mail } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -31,7 +31,7 @@ export default function Contact() {
           className="text-secondary hover:text-primary transition-colors"
           aria-label="GitHub"
         >
-          <Github size={24} />
+          <GitBranch size={24} />
         </a>
         <a
           href="https://linkedin.com/in/username"
@@ -40,7 +40,7 @@ export default function Contact() {
           className="text-secondary hover:text-primary transition-colors"
           aria-label="LinkedIn"
         >
-          <Linkedin size={24} />
+          <Link size={24} />
         </a>
         <a
           href="https://twitter.com/username"
@@ -49,7 +49,7 @@ export default function Contact() {
           className="text-secondary hover:text-primary transition-colors"
           aria-label="Twitter"
         >
-          <Twitter size={24} />
+          <X size={24} />
         </a>
       </div>
     </SectionWrapper>

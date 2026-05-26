@@ -1,4 +1,4 @@
-import { Github, ExternalLink } from "lucide-react";
+import { GitBranch, ExternalLink } from "lucide-react";
 import { Project } from "@/data/projects";
 
 type ProjectCardProps = {
@@ -38,7 +38,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-secondary hover:text-primary transition-colors text-sm"
           >
-            <Github size={15} />
+            <GitBranch size={15} />
             <span>GitHub</span>
           </a>
         )}
