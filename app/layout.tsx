@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Onur Akbaş — Software Developer",
+  title: "Onur Akbaş — Software Enthusiast",
   description:
-    "Personal portfolio of Onur Akbaş, a software developer building modern web applications.",
+    "Personal portfolio of Onur Akbaş, a software enthusiast building cross-platform mobile applications with Flutter.",
 };
 
 export default function RootLayout({

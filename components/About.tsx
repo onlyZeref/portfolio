@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import SectionWrapper from "./SectionWrapper";
 
 const technologies = [
-  "TypeScript", "React", "Next.js", "Node.js",
-  "Go", "PostgreSQL", "Redis", "Docker",
-  "Git", "REST APIs", "GraphQL", "Tailwind CSS",
+  "Flutter", "Dart", "Firebase", "Riverpod",
+  "Provider", "Bloc", "REST APIs", "SQLite",
+  "Hive", "Git", "Android", "iOS",
 ];
 
 export default function About() {
@@ -21,16 +21,16 @@ export default function About() {
         <div>
           <p className="text-secondary text-lg leading-relaxed mb-4">
             Merhaba! Ben <span className="text-primary font-medium">Onur Akbaş</span>,
-            modern web uygulamaları geliştiren bir yazılım geliştiricisiyim.
+            mobil uygulama geliştirmeye meraklı bir yazılım meraklısıyım.
           </p>
           <p className="text-secondary text-lg leading-relaxed mb-4">
-            Full-stack geliştirme konusunda deneyimliyim; kullanıcı dostu
-            arayüzlerden ölçeklenebilir backend servislerine kadar her katmanda
-            çalışmaktan keyif alıyorum.
+            Flutter ve Dart kullanarak cross-platform mobil uygulamalar
+            geliştiriyorum; hem Android hem iOS için akıcı ve modern
+            arayüzler oluşturmaktan keyif alıyorum.
           </p>
           <p className="text-secondary text-lg leading-relaxed">
-            Yeni teknolojiler öğrenmeye ve açık kaynak projelere katkı sağlamaya
-            her zaman açığım.
+            Kendimi sürekli geliştiriyor, yeni Flutter paketleri ve
+            state management çözümleri üzerine çalışıyorum.
           </p>
         </div>
 

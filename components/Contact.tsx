@@ -1,5 +1,6 @@
 import SectionWrapper from "./SectionWrapper";
-import { GitBranch, Link, X, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { FaGithub, FaLinkedin, FaXTwitter } from "react-icons/fa6";
 
 export default function Contact() {
   return (
@@ -16,7 +17,9 @@ export default function Contact() {
       </p>
 
       <a
-        href="mailto:onurakbas.342@gmail.com"
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=onurakbas.342@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
         className="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-gradient-to-r from-accent to-accent-2 text-white font-medium hover:opacity-90 transition-opacity mb-12"
       >
         <Mail size={18} />
@@ -31,25 +34,25 @@ export default function Contact() {
           className="text-secondary hover:text-primary transition-colors"
           aria-label="GitHub"
         >
-          <GitBranch size={24} />
+          <FaGithub size={24} />
         </a>
         <a
-          href="https://linkedin.com/in/onurakbas"
+          href="https://www.linkedin.com/in/onur-akba%C5%9F-204663238/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-secondary hover:text-primary transition-colors"
           aria-label="LinkedIn"
         >
-          <Link size={24} />
+          <FaLinkedin size={24} />
         </a>
         <a
-          href="https://twitter.com/onlyZeref"
+          href="https://x.com/onlyZeref"
           target="_blank"
           rel="noopener noreferrer"
           className="text-secondary hover:text-primary transition-colors"
           aria-label="Twitter"
         >
-          <X size={24} />
+          <FaXTwitter size={24} />
         </a>
       </div>
     </SectionWrapper>

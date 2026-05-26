@@ -8,25 +8,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "E-Commerce Platform",
+    title: "Expense Tracker",
     description:
-      "Full-stack e-commerce app with cart, checkout, and admin dashboard.",
-    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
-    githubUrl: "https://github.com/username/ecommerce",
-    liveUrl: "https://ecommerce.example.com",
+      "Cross-platform mobile app to track daily expenses with charts and category breakdowns.",
+    tags: ["Flutter", "Dart", "Hive", "Riverpod"],
+    githubUrl: "https://github.com/onlyZeref/expense-tracker",
   },
   {
-    title: "Real-Time Chat App",
+    title: "Weather App",
     description:
-      "WebSocket-based chat application supporting rooms and direct messages.",
-    tags: ["Node.js", "Socket.io", "React", "Redis"],
-    githubUrl: "https://github.com/username/chat-app",
+      "Real-time weather app with location detection, 7-day forecast, and animated UI.",
+    tags: ["Flutter", "Dart", "REST API", "Provider"],
+    githubUrl: "https://github.com/onlyZeref/weather-app",
   },
   {
-    title: "CLI Task Manager",
+    title: "Notes App",
     description:
-      "Terminal-based task manager with priority queues and due date tracking.",
-    tags: ["Go", "Cobra", "SQLite"],
-    githubUrl: "https://github.com/username/taskman",
+      "Minimal note-taking app with local storage, tags, and dark/light theme support.",
+    tags: ["Flutter", "Dart", "SQLite", "Bloc"],
+    githubUrl: "https://github.com/onlyZeref/notes-app",
   },
 ];
