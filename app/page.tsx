@@ -15,7 +15,7 @@ export default function Home() {
         <Contact />
       </main>
       <footer className="text-center py-8 text-secondary text-sm border-t border-white/5">
-        <p>© {new Date().getFullYear()} Your Name. Tüm hakları saklıdır.</p>
+        <p>© {new Date().getFullYear()} Onur Akbaş. Tüm hakları saklıdır.</p>
       </footer>
     </>
   );

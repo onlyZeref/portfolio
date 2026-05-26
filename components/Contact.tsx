@@ -16,7 +16,7 @@ export default function Contact() {
       </p>
 
       <a
-        href="mailto:your@email.com"
+        href="mailto:onurakbas.342@gmail.com"
         className="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-gradient-to-r from-accent to-accent-2 text-white font-medium hover:opacity-90 transition-opacity mb-12"
       >
         <Mail size={18} />
@@ -25,7 +25,7 @@ export default function Contact() {
 
       <div className="flex justify-center gap-8">
         <a
-          href="https://github.com/username"
+          href="https://github.com/onlyZeref"
           target="_blank"
           rel="noopener noreferrer"
           className="text-secondary hover:text-primary transition-colors"
@@ -34,7 +34,7 @@ export default function Contact() {
           <GitBranch size={24} />
         </a>
         <a
-          href="https://linkedin.com/in/username"
+          href="https://linkedin.com/in/onurakbas"
           target="_blank"
           rel="noopener noreferrer"
           className="text-secondary hover:text-primary transition-colors"
@@ -43,7 +43,7 @@ export default function Contact() {
           <Link size={24} />
         </a>
         <a
-          href="https://twitter.com/username"
+          href="https://twitter.com/onlyZeref"
           target="_blank"
           rel="noopener noreferrer"
           className="text-secondary hover:text-primary transition-colors"

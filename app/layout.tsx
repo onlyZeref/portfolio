@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Your Name — Software Developer",
+  title: "Onur Akbaş — Software Developer",
   description:
-    "Personal portfolio of Your Name, a software developer building modern web applications.",
+    "Personal portfolio of Onur Akbaş, a software developer building modern web applications.",
 };
 
 export default function RootLayout({

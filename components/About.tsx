@@ -20,7 +20,7 @@ export default function About() {
         {/* Bio */}
         <div>
           <p className="text-secondary text-lg leading-relaxed mb-4">
-            Merhaba! Ben <span className="text-primary font-medium">Your Name</span>,
+            Merhaba! Ben <span className="text-primary font-medium">Onur Akbaş</span>,
             modern web uygulamaları geliştiren bir yazılım geliştiricisiyim.
           </p>
           <p className="text-secondary text-lg leading-relaxed mb-4">

@@ -19,7 +19,7 @@ export default function Navbar() {
           href="#"
           className="text-primary font-bold text-lg tracking-tight hover:text-accent transition-colors"
         >
-          Your Name
+          Onur Akbaş
         </a>
 
         {/* Desktop links */}
